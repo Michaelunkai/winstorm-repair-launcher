@@ -1,0 +1,19 @@
+# PowerShell artifacts
+*.log
+*.tmp
+*.bak
+
+# Local verification artifacts
+artifacts/
+
+# Downloaded vendor packages and extracted apps are installed outside this repo
+*.zip
+*.exe
+*.dll
+
+# OS/editor noise
+Thumbs.db
+Desktop.ini
+.DS_Store
+.idea/
+.vscode/
